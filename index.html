@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hamza Tauqeer | C#/WPF, Computer Vision and Machine Learning Developer</title>
+<meta name="description" content="Hamza Tauqeer builds C#/WPF desktop apps, computer vision and machine learning systems, and technical reports. Available part time for clients worldwide.">
+<link rel="canonical" href="https://electromind18.github.io/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1f3fd6">
+<meta property="og:type" content="website"><meta property="og:url" content="https://electromind18.github.io/"><meta property="og:title" content="Hamza Tauqeer | C#/WPF, Computer Vision and Machine Learning Developer"><meta property="og:description" content="Hamza Tauqeer builds C#/WPF desktop apps, computer vision and machine learning systems, and technical reports. Available part time for clients worldwide."><meta property="og:image" content="https://electromind18.github.io/preview.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Hamza Tauqeer", "jobTitle": "Software and AI engineer", "url": "https://electromind18.github.io/", "image": "https://electromind18.github.io/hamza.jpg", "knowsAbout": ["C#", "WPF", "Avalonia", ".NET", "HMI development", "Computer vision", "Machine learning", "Deep learning", "SCADA data analysis", "Technical writing"], "sameAs": ["https://www.linkedin.com/in/hamza-tauqeer-658555213/", "https://github.com/Electromind18"]}}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1030);--ink:light-dark(#11152b,#eef1ff);--soft:light-dark(#4a5072,#b4bce3);--line:light-dark(#d3d8ec,#2f3a72);--field:light-dark(#1f3fd6,#172fae);--stage:light-dark(#132a9c,#101f75);--pink:#ffc4d9;--dark:#11152b;--link:light-dark(#1f3fd6,#aebcff);--pick:light-dark(#1f3fd6,#ffc4d9);--onpick:light-dark(#fff,#11152b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+@media(min-width:900px) and (min-height:521px){html{font-size:clamp(100%,min(1.25vw,2.05vh),40px)}}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}h1{font-size:clamp(1.9375rem,3.5vw,2.875rem)}h2{font-size:clamp(1.75rem,2.8vw,2.375rem)}h3{font-size:1.25rem;line-height:1.25;letter-spacing:-.01em}
+a{color:var(--link);text-underline-offset:3px}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}svg,img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.875rem;padding:0.5rem 1.25rem;border:2px solid var(--pick);border-radius:0.4375rem;font-weight:700;text-decoration:none;background:none;color:var(--link)}.btn.main{background:var(--pick);color:var(--onpick)}.btn:hover{text-decoration:underline}
+.seg{display:flex;flex-wrap:wrap;gap:0.5rem}.seg button{min-height:2.75rem;padding:0.375rem 1rem;border:1px solid var(--line);border-radius:0.4375rem;background:none;font-weight:500}.seg button:hover{border-color:var(--pick)}.seg button[aria-pressed=true],.seg button[aria-selected=true]{background:var(--pick);border-color:var(--pick);color:var(--onpick);font-weight:700}
+:focus-visible{outline:3px solid var(--pick);outline-offset:2px}.rail :focus-visible,.stage :focus-visible{outline-color:var(--pink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try{const m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch{}</script>
+</head>
+<body>
+
+<style>
+.app{display:grid;grid-template-columns:16rem minmax(0,1fr);min-height:100vh}
+.rail{background:var(--field);color:#fff;position:sticky;top:0;height:100vh;overflow-y:auto;padding:1.5rem 1.25rem 1rem;display:flex;flex-direction:column}
+.id{display:block}.id img{width:6.5rem;height:6.5rem;border-radius:0.625rem;object-fit:cover;object-position:50% 25%;margin-bottom:0.75rem}.id b{font-size:1.375rem;line-height:1.15;letter-spacing:-.02em;display:block}.id span{font-size:0.9375rem;color:#dfe5ff}
+.rail nav{display:grid;gap:2px;margin:1.125rem -0.5rem}.rail nav a{display:flex;align-items:center;gap:0.75rem;min-height:2.75rem;padding:0 0.75rem;border-radius:0.4375rem;color:#fff;text-decoration:none;font-weight:500;font-size:1.0625rem}.rail nav a:hover{background:#ffffff1f}.rail nav a[aria-current]{background:#fff;color:#1a34b8;font-weight:700}
+.rail svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.reach{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:0.5rem}.reach a,.reach button{display:flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.75rem;border:1px solid #8ea2fa;border-radius:0.4375rem;color:#fff;background:none;text-decoration:none;font-size:0.9375rem;font-weight:500}.reach a:hover,.reach button:hover{background:#ffffff1f}
+.reach .wa{grid-column:1/-1;background:var(--pink);border-color:var(--pink);color:var(--dark);font-weight:700;font-size:1rem}.reach .wa:hover{background:#fff}.reach button{grid-column:1/-1;border-color:transparent}
+main{padding:clamp(1.375rem,3vw,2.5rem) clamp(1rem,3.4vw,3.25rem) 2rem;max-width:80rem;width:100%}
+@media(max-width:899px),(max-height:520px){
+.app{display:block;padding-bottom:calc(4rem + env(safe-area-inset-bottom,0px))}
+.rail{height:auto;flex-direction:row;align-items:center;gap:0.625rem;padding:0.5rem 1rem;z-index:4;overflow:visible}.id{display:grid;grid-template-columns:2.75rem minmax(0,1fr);column-gap:0.625rem;align-items:center;flex:1;line-height:1.2}.id img{width:2.75rem;height:2.75rem;margin:0;grid-row:1/3}.id b{font-size:1.0625rem;align-self:end}.id span{font-size:0.8125rem;align-self:start}
+.rail nav{position:fixed;inset:auto 0 0;margin:0;background:var(--field);grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:0.25rem 0.25rem calc(0.25rem + env(safe-area-inset-bottom,0px));z-index:5}.rail nav a{flex-direction:column;justify-content:center;gap:2px;font-size:0.8125rem;padding:0.25rem 0;min-height:3.5rem}
+.reach{margin:0;display:flex}.reach a:not(.wa){display:none}.reach .wa{padding:0 0.875rem}.reach .wa svg{display:none}.reach button{width:2.75rem;font-size:0;gap:0}
+}
+@media(max-width:380px){.id span{display:none}.id b{grid-row:1/3;align-self:center;font-size:1rem}.reach .wa{padding:0 .625rem;font-size:.9375rem}.rail{gap:.375rem;padding-inline:.75rem}}
+@media(max-height:520px){.app{padding-bottom:0}.rail nav{position:static;display:flex;padding:0;background:none}.rail nav a{min-height:44px;padding:0 .625rem;font-size:.9375rem}.rail nav svg,.id span{display:none}.id b{grid-row:1/3;align-self:center}}
+@media(max-height:520px) and (max-width:700px){.id b{display:none}.id{flex:none}.rail nav{margin-right:auto}.rail nav a{padding:0 .375rem;font-size:.875rem}}
+@media(min-width:900px) and (min-height:521px) and (max-height:740px){.rail{padding-block:1rem .5rem}.id img{width:4.5rem;height:4.5rem;margin-bottom:.5rem}.rail nav{margin-block:.75rem}main{padding-block:1.125rem 1rem}#home h1{font-size:1.875rem;text-wrap:wrap}#home .lead{margin:.375rem 0 .625rem;font-size:1.0625rem;max-width:none}.stage{margin-top:.75rem}.tabs button{min-height:2.5rem}.side h2{font-size:1.1875rem}.ctl button,.ctl label.f{min-height:2.375rem}.ctl input[type=range]{height:1.625rem}.side{padding-block:.625rem;gap:.4375rem}}
+@media(min-width:900px) and (min-height:521px){main{margin-inline:auto}}
+</style>
+<div class="app">
+<header class="rail">
+<div class="id"><img src="hamza.jpg" alt="Hamza Tauqeer" width="104" height="104"><b>Hamza Tauqeer</b><span>Software and AI engineer</span></div>
+<nav aria-label="Main">
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+<a href="#services"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Services</a>
+<a href="#work"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Work</a>
+<a href="#about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>About</a>
+<a href="#contact"><svg viewBox="0 0 24 24"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Contact</a>
+</nav>
+<div class="reach">
+<a class="wa" data-wa href="https://wa.me/923155222936" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l1.500-4A8 8 0 1 1 9 19z"/></svg>WhatsApp</a>
+<a data-mail href="mailto:hamzatauqeer.nust@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/hamza-tauqeer-658555213/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/Electromind18" target="_blank" rel="noopener">GitHub</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=f6LGsoMAAAAJ" target="_blank" rel="noopener">Scholar</a>
+<button id="mode" type="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg><span id="modeT">Dark theme</span></button>
+</div>
+</header>
+<main id="main">
+
+<style>
+#home .lead{font-size:1.125rem;line-height:1.45;color:var(--soft);margin:0.5rem 0 0.875rem;max-width:72ch}#needs{gap:0.5rem}#needs{gap:0.375rem}#needs button{padding:0.375rem 0.625rem;font-size:0.875rem}@media(max-width:480px){#home .lead{font-size:1rem}#needs{gap:0.375rem}#needs button{padding:0.375rem 0.625rem;font-size:0.875rem}}
+.stage{background:var(--stage);color:#fff;border-radius:0.75rem;margin-top:1rem;overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#0000002e}.tabs button{border:0;background:none;color:#dfe5ff;min-height:3.125rem;font-weight:500;padding:0.375rem;line-height:1.2}.tabs button:hover{color:#fff;background:#ffffff14}.tabs button[aria-selected=true]{background:var(--pink);color:var(--dark);font-weight:700}
+.pane{display:grid;grid-template-columns:minmax(0,1fr) 18.25rem}.pane canvas{display:block;width:100%;height:100%;aspect-ratio:16/10;touch-action:pan-y}
+.side{padding:0.875rem 1.125rem;display:flex;flex-direction:column;gap:0.5625rem;font-size:0.9375rem;line-height:1.4}.side h2{font-size:1.3125rem;letter-spacing:-.01em;line-height:1.2}
+.side dl{display:grid;grid-template-columns:auto auto;gap:0;font-variant-numeric:tabular-nums}.side dt,.side dd{padding:0.25rem 0;border-top:1px solid #ffffff38}.side dd{text-align:right;font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:auto}.ctl button,.ctl label.f{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0.25rem 0.75rem;border:1px solid #8ea2fa;border-radius:0.4375rem;background:none;color:#fff;font-weight:500;cursor:pointer}.ctl button:hover,.ctl label.f:hover{background:#ffffff1f}.ctl button[aria-pressed=true]{background:#fff;color:var(--dark);border-color:#fff}
+.ctl label.s{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:0 0.625rem}.ctl label.s input{flex:1 1 8.125rem;width:auto}.ctl input[type=range]{width:100%;height:2rem;accent-color:var(--pink);margin:0}.ctl input[type=file]{position:absolute;opacity:0;width:1px;height:1px}.ctl label.f:focus-within{outline:3px solid var(--pink)}
+.note{font-size:0.8125rem;color:#cfd8ff}.side a{color:#fff}
+@media(max-width:680px){.pane{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:681px){#home{display:flex;flex-direction:column;min-height:calc(100vh - 13.5rem)}.stage{flex:1;display:flex;flex-direction:column}.pane{flex:1;position:relative;min-height:22rem}.pane canvas{position:absolute;inset:0;grid-area:1/1/2/2;height:100%;aspect-ratio:auto}.side{grid-column:2}}
+@media(min-width:900px) and (min-height:521px){#home{min-height:calc(100vh - clamp(1.375rem,3vw,2.5rem) - 2rem)}}
+@media(min-width:900px) and (min-height:521px) and (max-height:740px){#home{min-height:calc(100vh - 2.125rem)}}
+@media(max-width:480px){.tabs button{font-size:0.875rem;min-height:3.375rem}}
+</style>
+<section id="home">
+<h1>Desktop software and AI for systems that run in real time</h1>
+<p class="lead">I help engineering teams with C#/WPF applications, computer vision, machine learning and technical writing. Available part time. What do you need?</p>
+<div class="seg" id="needs"></div>
+<div class="stage">
+<div class="tabs" role="tablist" aria-label="Live demos"><button role="tab" id="t0" aria-controls="p0">Live display</button><button role="tab" id="t1" aria-controls="p1">Image AI</button><button role="tab" id="t2" aria-controls="p2">Sensor data</button><button role="tab" id="t3" aria-controls="p3">3D motion</button></div>
+
+<div class="pane" id="p0" role="tabpanel" aria-labelledby="t0"><canvas id="c0" role="img" aria-label="Simulated harbour with moving vessels"></canvas>
+<div class="side"><h2>Follow live traffic</h2><p>Click a vessel to follow it. Yellow lines warn when two come close.</p>
+<dl><dt>Vessel</dt><dd id="v1">–</dd><dt>Type</dt><dd id="v2">–</dd><dt>Speed</dt><dd id="v3">–</dd><dt>Heading</dt><dd id="v4">–</dd><dt>Close pairs</dt><dd id="v5">–</dd></dl>
+<div class="ctl"><button id="vPause">Pause</button><button id="vNext">Next vessel</button><button id="vTrail" aria-pressed="true">Trails</button><button id="vFast" aria-pressed="false">Fast</button></div><p class="note">Simulated data</p></div></div>
+
+<div class="pane" id="p1" role="tabpanel" aria-labelledby="t1" hidden><canvas id="c1" role="img" aria-label="Aerial image, degraded on the left and enhanced on the right" style="cursor:ew-resize"></canvas>
+<div class="side"><h2>Detect, then enhance</h2><p>Spoil the image. A detector from my research finds and fixes the problem. Drag to compare.</p>
+<dl><dt>Detected</dt><dd id="r1">–</dd><dt>Fix applied</dt><dd id="r2">–</dd><dt>Brightness, haze</dt><dd><span id="r3">–</span> / <span id="r4">–</span></dd></dl>
+<div class="ctl"><button data-c="clean">Clean</button><button data-c="haze" aria-pressed="true">Haze</button><button data-c="low">Low light</button><label class="s" for="rS">Strength<input type="range" id="rS" min="0" max="100" value="60"></label><label class="f" for="rF">Try your own aerial photo<input type="file" id="rF" accept="image/*"></label></div>
+<p class="note">Simplified version. Photos stay in your browser. <a href="https://github.com/Electromind18/detect-then-enhance" target="_blank" rel="noopener">See the code</a></p></div></div>
+
+<div class="pane" id="p2" role="tabpanel" aria-labelledby="t2" hidden><canvas id="c2" role="img" aria-label="Wind speed against power with two fitted curves"></canvas>
+<div class="side"><h2>Find the truth in bad data</h2><p>Add faulty turbine readings. The usual average drifts away, while a robust fit stays on the real curve.</p>
+<dl><dt>Error, average</dt><dd id="w1">–</dd><dt>Error, robust fit</dt><dd id="w2">–</dd></dl>
+<div class="ctl"><label class="s" for="wS">Faulty readings: <b id="wT"></b><input type="range" id="wS" min="0" max="45" value="25"></label><button id="wN">New data</button></div><p class="note">Simulated data and a simple robust fit. My published work uses a U-Net on real turbine records.</p></div></div>
+
+<div class="pane" id="p3" role="tabpanel" aria-labelledby="t3" hidden><canvas id="c3" tabindex="0" role="img" aria-label="Sensor board and its 3D twin. Drag or use the arrow keys to tilt." style="cursor:grab"></canvas>
+<div class="side"><h2>A twin that copies motion</h2><p>Drag to tilt the board. Its twin follows from noisy sensor readings. Turn smoothing off to see why it matters.</p>
+<dl><dt>Pitch</dt><dd id="m1">–</dd><dt>Yaw</dt><dd id="m2">–</dd><dt>Roll</dt><dd id="m3">–</dd></dl>
+<div class="ctl"><button id="mS" aria-pressed="true">Smoothing</button><button id="mR">Level board</button></div><p class="note">Simulated sensor. I built the real one with Arduino, C# and Unity.</p></div></div>
+</div>
+</section>
+
+<style>
+.sv{display:grid;grid-template-columns:16.25rem minmax(0,1fr);gap:clamp(1.25rem,3vw,2.75rem);margin-top:1.5rem}
+.pickl{display:grid;gap:0.5rem;align-content:start}.pickl button{text-align:start;border:1px solid var(--line);border-radius:0.5625rem;background:none;padding:0.875rem 1rem;font-weight:700;font-size:1.0625rem;line-height:1.25;min-height:4rem}.pickl button:hover{border-color:var(--pick)}.pickl button[aria-selected=true]{background:var(--pick);border-color:var(--pick);color:var(--onpick)}
+#svD>p:first-of-type{color:var(--soft);font-size:1.125rem;margin:0.375rem 0 1.125rem}#svD h3{font-size:1.625rem}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2.25rem}.two h4,.how h4{margin:0 0 0.375rem;font-size:1rem}.two ul{padding-left:1.125rem}.two li{margin:0.25rem 0}.lk{display:grid;justify-items:start}.lk button{border:0;background:none;padding:0;min-height:2.25rem;color:var(--link);text-decoration:underline;text-underline-offset:3px;text-align:start;font-weight:500}
+.how{background:var(--pink);color:var(--dark);border-radius:0.625rem;padding:1.125rem 1.25rem;margin-top:1.375rem}.how .seg button{border-color:#11152b66}.how .seg button[aria-pressed=true]{background:#1f3fd6;border-color:#1f3fd6;color:#fff}.how p{margin:0.75rem 0 0.875rem;font-size:1.125rem;line-height:1.4;min-height:2.8em}.how .btn{background:var(--dark);border-color:var(--dark);color:#fff}
+@media(max-width:1000px){.sv{grid-template-columns:minmax(0,1fr)}.pickl{grid-template-columns:repeat(2,minmax(0,1fr))}.pickl button{font-size:1rem;padding:0.625rem 0.75rem}}@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:900px) and (min-height:521px) and (max-height:740px){.sv{margin-top:1rem}#svD>p:first-of-type{margin:.25rem 0 .625rem}.lk button{min-height:1.875rem}.how{margin-top:.75rem;padding:.75rem 1.25rem}.how p{min-height:0;margin:.5rem 0 .625rem}}
+</style>
+<section id="services">
+<h2>How I can help you</h2>
+<div class="sv"><div class="pickl" role="tablist" aria-label="Services" id="svL"></div><div id="svD" role="tabpanel" aria-live="polite"></div></div>
+</section>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;gap:0.875rem 1.5rem;align-items:center;justify-content:space-between;margin-bottom:1.375rem}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.375rem 1.125rem}.grid button{border:0;background:none;padding:0;text-align:start;display:flex;flex-direction:column;gap:0.25rem;border-radius:0.5625rem;line-height:1.35}.grid svg{width:100%;height:auto;border-radius:0.5625rem;margin-bottom:0.375rem}.grid b{font-size:1.0625rem;line-height:1.25}.grid span{color:var(--soft);font-size:0.9375rem}.grid button:hover b{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1140px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 0.75rem}}
+dialog{border:0;border-radius:0.75rem;padding:0;width:min(47.5rem,calc(100vw - 1.5rem));max-height:calc(100vh - 1.5rem);background:var(--bg);color:var(--ink)}dialog::backdrop{background:#070b22b8}
+.dz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.art{display:grid;align-items:center}.art svg{width:100%;height:auto}.dz>.tx{padding:1.375rem}.dz h3{font-size:1.5625rem;margin-bottom:0.625rem}.dz p{margin-bottom:0.625rem}.dz .st{color:var(--soft);font-size:0.9375rem}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 0.75rem;font-size:0.875rem;margin:0.25rem 0 0.75rem}.pr i{grid-column:1/-1;display:block;height:0.5625rem;border-radius:2px;background:var(--line);position:relative;margin-bottom:0.3125rem}.pr i::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--b);background:var(--pick);border-radius:2px}.pr i::after{content:"";position:absolute;top:-3px;bottom:-3px;left:var(--a);width:3px;background:var(--ink)}
+.df{display:flex;flex-wrap:wrap;gap:0.5rem;padding:0.875rem 1.375rem;border-top:1px solid var(--line)}.df .x{margin-left:auto}
+@media(max-width:640px){.dz{grid-template-columns:minmax(0,1fr)}.df .btn{padding:0.5rem 0.8125rem}}
+</style>
+<section id="work">
+<div class="hd"><h2>Selected work</h2><div class="seg" id="flt" role="group" aria-label="Filter projects"></div></div>
+<div class="grid" id="grid"></div>
+<dialog id="dlg" aria-labelledby="dT"><div class="dz" id="dB"></div><div class="df"><button class="btn" id="dP">Previous</button><button class="btn" id="dN">Next</button><button class="btn main x" id="dX">Close</button></div></dialog>
+</section>
+
+<style>
+.ab p.in{font-size:1.125rem;max-width:70ch;margin:0.75rem 0 1.25rem}.rows{list-style:none;padding:0;margin-top:1rem}.rows li{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:2px 1.5rem;padding:0.75rem 0;border-top:1px solid var(--line)}.rows li>span:first-child{color:var(--soft)}.rows small{font-size:0.9375rem;color:var(--soft);display:block}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 2.5rem;margin-top:1.25rem}.sk h3{margin-bottom:0.25rem;font-size:1.125rem}.sk div{border-top:1px solid var(--line);padding-top:0.75rem}
+@media(max-width:560px){.rows li,.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="ab">
+<h2>An engineer who has worked on both sides of the screen</h2>
+<p class="in">I have over four years of engineering experience. Before I built operator software, I used it: I ran SCADA and substation equipment at a 50 MW wind power plant. Today I develop real-time desktop systems in C# and research computer vision and deep learning. I'm based in Pakistan (UTC+5).</p>
+<div class="seg" role="tablist" aria-label="About" id="abT"><button role="tab" aria-controls="a0">Experience</button><button role="tab" aria-controls="a1">Publications</button><button role="tab" aria-controls="a2">Skills</button></div>
+<ul class="rows" id="a0" role="tabpanel">
+<li><span>2024 to now</span><div><b>Research Officer, HMI and Operating Systems</b><small>National Aerospace Science &amp; Technology Park</small></div></li>
+<li><span>2023 to 2024</span><div><b>Technical Associate, Energy and Power Planning</b><small>Central Power Purchasing Agency. Forecasting, energy modeling, Python automation and Power BI</small></div></li>
+<li><span>2022 to 2023</span><div><b>Junior O&amp;M Engineer</b><small>HydroChina International Engineering. SCADA, substation and 20 wind turbines</small></div></li>
+<li><span>2026</span><div><b>MS Electrical Engineering, AI and Autonomous Systems</b><small>NUST Islamabad. CGPA 3.95/4.0, thesis grade A</small></div></li>
+<li><span>2022</span><div><b>BS Electronics Engineering</b><small>UET Taxila. Merit scholarship</small></div></li>
+</ul>
+<ul class="rows" id="a1" role="tabpanel" hidden>
+<li><span>Accepted</span><div><b>Site-adapted U-Net and classical benchmarking for wind turbine power curve modeling under SCADA data quality variation</b><small>Scientific Reports, first author. <a href="https://github.com/Electromind18/wind-turbine-power-curve-unet" target="_blank" rel="noopener">Code</a></small></div></li>
+<li><span>Published</span><div><b>Comparative Study of Deep Neural Networks for Real-Time Fire Detection Using Mixed-Precision Inference</b><small>IEEE J-STARS, co-author</small></div></li>
+<li><span>Published</span><div><b>Intelligent Evaluation and Categorization of SONAR Images</b><small>IET book chapter, co-author</small></div></li>
+<li><span>Published</span><div><b>Smart Agriculture with Enhanced Accuracy for Fruit Detection Using Conv2D</b><small>ICADA 2024, co-author</small></div></li>
+<li><span>Submitted</span><div><b>Detect, Then Enhance: Lightweight Degradation-Aware Enhancement Routing for Frozen Remote-Sensing Vision-Language Models</b><small>IEEE J-STARS, first author. <a href="https://github.com/Electromind18/detect-then-enhance" target="_blank" rel="noopener">Code</a></small></div></li>
+<li><span>Submitted</span><div><b>Advanced PLC &amp; HMI Driven Bottle Filling &amp; Capping Machine</b><small>IEEE ICRAI 2026, first author</small></div></li>
+</ul>
+<div class="sk" id="a2" role="tabpanel" hidden>
+<div><h3>Desktop software</h3>C#, .NET, WPF, Avalonia, MVVM, GIS, Protobuf, TCP/UDP, SkiaSharp, Mapsui, SQLite, Unity 3D</div>
+<div><h3>AI and data</h3>Python, PyTorch, TensorFlow, OpenCV, scikit-learn, Pandas, NumPy, SciPy</div>
+<div><h3>Engineering</h3>SCADA, PLC and HMI, MATLAB/Simulink, Arduino, control systems, LEAP, PLEXOS</div>
+<div><h3>Reporting and languages</h3>LaTeX, Power BI, Office, Git. Fluent English and native Urdu</div>
+<div><h3>Machine Learning Specialization</h3>Stanford University and DeepLearning.AI</div>
+<div><h3>Deep Learning Specialization</h3>DeepLearning.AI</div>
+</div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:clamp(1.5rem,3.500vw,3rem);margin-top:1.25rem}.ct form{display:grid;gap:1rem}.ct fieldset{border:0;padding:0;margin:0}.ct legend,.ct label{font-weight:700;padding:0;margin-bottom:0.375rem;display:block}
+.ct input,.ct textarea{width:100%;border:1px solid light-dark(#8088ab,#6673b5);border-radius:0.4375rem;background:none;padding:0.625rem 0.75rem;min-height:2.875rem}.ct textarea{min-height:5.75rem;resize:vertical;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:0.625rem}#cn{font-size:0.9375rem;color:var(--soft)}
+.dir{background:var(--field);color:#fff;border-radius:0.75rem;padding:1.125rem;align-self:start}.dir svg{width:9.375rem;border-radius:0.5rem;margin:0 auto 0.625rem}.dir p{text-align:center;font-size:0.9375rem;margin-bottom:0.625rem}.dir a{color:#fff;display:block;padding:0.5625rem 0;border-top:1px solid #ffffff4d;font-weight:700;text-decoration:none;overflow-wrap:anywhere;line-height:1.35;font-size:0.9375rem}.dir a:hover{text-decoration:underline}.dir small{display:block;font-weight:400;font-size:0.875rem;color:#dfe5ff}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}.dir .q{display:none}.dir{order:-1}}
+</style>
+<section id="contact">
+<h2>Tell me what you need</h2>
+<div class="ct">
+<form id="fm">
+<fieldset><legend>I need help with</legend><div class="seg" id="kS"></div></fieldset>
+<fieldset><legend>I'm looking for</legend><div class="seg" id="kE"></div></fieldset>
+<div><label for="fN">Your name</label><input id="fN" autocomplete="name"></div>
+<div><label for="fM">A few lines about the work</label><textarea id="fM"></textarea></div>
+<div class="acts"><a class="btn main" id="gW" target="_blank" rel="noopener" href="https://wa.me/923155222936">Send on WhatsApp</a><a class="btn" id="gM" href="mailto:hamzatauqeer.nust@gmail.com">Send by email</a><button class="btn" type="button" id="gC">Copy message</button></div>
+<p id="cn" role="status">Your message opens ready to send. You press send yourself.</p>
+</form>
+<div class="dir"><div class="q"><svg viewBox="-3 -3 31 31" role="img" aria-label="QR code that opens a WhatsApp chat with Hamza"><path fill="#fff" d="M-3-3h31v31h-31z"/><path fill="#11152b" d="M0 0h7v1h-7zM10 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM15 1h2v1h-2zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h4v1h-4zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h4v1h-4zM15 3h2v1h-2zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM12 4h1v1h-1zM14 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM14 5h2v1h-2zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM8 7h2v1h-2zM14 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h2v1h-2zM12 8h2v1h-2zM15 8h2v1h-2zM18 8h5v1h-5zM0 9h1v1h-1zM2 9h1v1h-1zM8 9h1v1h-1zM10 9h3v1h-3zM14 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM0 10h1v1h-1zM3 10h2v1h-2zM6 10h1v1h-1zM8 10h2v1h-2zM11 10h1v1h-1zM14 10h3v1h-3zM18 10h4v1h-4zM23 10h2v1h-2zM1 11h2v1h-2zM5 11h1v1h-1zM9 11h2v1h-2zM12 11h1v1h-1zM14 11h2v1h-2zM17 11h3v1h-3zM24 11h1v1h-1zM1 12h2v1h-2zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h2v1h-2zM16 12h1v1h-1zM18 12h3v1h-3zM22 12h3v1h-3zM0 13h3v1h-3zM4 13h2v1h-2zM7 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h6v1h-6zM12 14h2v1h-2zM15 14h3v1h-3zM19 14h3v1h-3zM23 14h2v1h-2zM0 15h1v1h-1zM3 15h1v1h-1zM7 15h2v1h-2zM11 15h1v1h-1zM16 15h1v1h-1zM19 15h2v1h-2zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h5v1h-5zM9 16h2v1h-2zM13 16h1v1h-1zM16 16h5v1h-5zM22 16h1v1h-1zM8 17h1v1h-1zM11 17h2v1h-2zM14 17h3v1h-3zM20 17h2v1h-2zM0 18h7v1h-7zM9 18h2v1h-2zM13 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h3v1h-3zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h5v1h-5zM15 19h2v1h-2zM20 19h2v1h-2zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h1v1h-1zM13 20h1v1h-1zM15 20h6v1h-6zM22 20h1v1h-1zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM8 21h5v1h-5zM14 21h1v1h-1zM17 21h2v1h-2zM20 21h5v1h-5zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h3v1h-3zM13 22h1v1h-1zM21 22h2v1h-2zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM12 23h1v1h-1zM15 23h3v1h-3zM19 23h3v1h-3zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h1v1h-1zM10 24h2v1h-2zM13 24h1v1h-1zM17 24h8v1h-8z"/></svg><p>Scan to chat on WhatsApp</p></div>
+<a data-wa href="https://wa.me/923155222936" target="_blank" rel="noopener"><small>WhatsApp</small>+92 315 5222936</a>
+<a data-mail href="mailto:hamzatauqeer.nust@gmail.com"><small>Email</small>hamzatauqeer.nust@gmail.com</a>
+<a href="https://www.linkedin.com/in/hamza-tauqeer-658555213/" target="_blank" rel="noopener"><small>LinkedIn</small>Hamza Tauqeer</a>
+<a href="https://github.com/Electromind18" target="_blank" rel="noopener"><small>GitHub</small>Electromind18</a></div>
+</div>
+</section>
+</main></div>
+<script src="data.js"></script>
+<script src="demos.js"></script>
+<script src="site.js"></script>
+</body></html>
